@@ -302,8 +302,10 @@
     "competition": "ACLE 第6節",
     "start": "2026-12-02T19:00:00+09:00",
     "location": "韓国・全州ワールドカップ競技場",
-    "youtube": {},
-    "result": ""
+    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=RYb8qp0qkEs",
+                "AFC公式": "https://www.youtube.com/watch?v=gyL9cZirzvI",
+                "DAZN": "https://www.youtube.com/watch?v=qS-1HwZ9MDs"},
+    "result": "L 0-1"
 },
 
 {
