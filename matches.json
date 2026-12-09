@@ -326,8 +326,9 @@
     "competition": "天皇杯 ラウンド16",
     "start": "2026-12-09T18:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
-    "result": ""
+    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=ngw8JTKrz7k",
+                "スカパー公式": "https://www.youtube.com/watch?v=UkGF4QWo7ug"},
+    "result": "W 1-0"
 },
 
 {
