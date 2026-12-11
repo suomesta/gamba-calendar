@@ -379,6 +379,186 @@
     "location": "タイ・ラーチャブリースタジアム",
     "youtube": {},
     "result": ""
+},
+
+{
+    "id": "20270213-cerezo",
+    "title": "セレッソ大阪 vs ガンバ大阪",
+    "competition": "J1リーグ 第21節",
+    "start": "2027-02-13T13:45:00+09:00",
+    "location": "ヤンマースタジアム長居",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270216-daejeon",
+    "title": "ガンバ大阪 vs 大田ハナシチズン",
+    "competition": "ACLE 第8節",
+    "start": "2027-02-16T19:00:00+09:00",
+    "location": "吹田サッカースタジアム",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270220-fagiano",
+    "title": "ファジアーノ岡山 vs ガンバ大阪",
+    "competition": "J1リーグ 第22節",
+    "start": "2027-02-20T12:55:00+09:00",
+    "location": "JFEスチール明石球技場",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270224-vissel",
+    "title": "ヴィッセル神戸 vs ガンバ大阪",
+    "competition": "J1リーグ 第25節",
+    "start": "2027-02-24T19:00:00+09:00",
+    "location": "ノエビアスタジアム神戸",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270228-avispa",
+    "title": "ガンバ大阪 vs アビスパ福岡",
+    "competition": "J1リーグ 第23節",
+    "start": "2027-02-28T15:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270305-grampus",
+    "title": "ガンバ大阪 vs 名古屋グランパス",
+    "competition": "J1リーグ 第24節",
+    "start": "2027-03-05T19:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270320-sanfrecce",
+    "title": "サンフレッチェ広島 vs ガンバ大阪",
+    "competition": "J1リーグ 第27節",
+    "start": "2027-03-20T14:00:00+09:00",
+    "location": "エディオンピースウイング広島",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270402-kawasaki",
+    "title": "ガンバ大阪 vs 川崎フロンターレ",
+    "competition": "J1リーグ 第28節",
+    "start": "2027-04-02T19:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270407-vvaren",
+    "title": "ガンバ大阪 vs V・ファーレン長崎",
+    "competition": "J1リーグ 第26節",
+    "start": "2027-04-07T19:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270410-verdy",
+    "title": "東京ヴェルディ vs ガンバ大阪",
+    "competition": "J1リーグ 第29節",
+    "start": "2027-04-10T15:00:00+09:00",
+    "location": "味の素スタジアム",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270418-jefunited",
+    "title": "ガンバ大阪 vs ジェフユナイテッド千葉",
+    "competition": "J1リーグ 第30節",
+    "start": "2027-04-18T15:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270425-reysol",
+    "title": "柏レイソル vs ガンバ大阪",
+    "competition": "J1リーグ 第31節",
+    "start": "2027-04-25T17:00:00+09:00",
+    "location": "三協フロンテア柏スタジアム",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270505-antlers",
+    "title": "ガンバ大阪 vs 鹿島アントラーズ",
+    "competition": "J1リーグ 第33節",
+    "start": "2027-05-05T15:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270509-marinos",
+    "title": "横浜F・マリノス vs ガンバ大阪",
+    "competition": "J1リーグ 第34節",
+    "start": "2027-05-09T14:00:00+09:00",
+    "location": "日産スタジアム",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270515-hollyhock",
+    "title": "ガンバ大阪 vs 水戸ホーリーホック",
+    "competition": "J1リーグ 第35節",
+    "start": "2027-05-15T16:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270523-fctokyo",
+    "title": "FC東京 vs ガンバ大阪",
+    "competition": "J1リーグ 第36節",
+    "start": "2027-05-23T16:00:00+09:00",
+    "location": "味の素スタジアム",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270530-spulse",
+    "title": "ガンバ大阪 vs 清水エスパルス",
+    "competition": "J1リーグ 第37節",
+    "start": "2027-05-30T15:00:00+09:00",
+    "location": "パナソニックスタジアム吹田",
+    "youtube": {},
+    "result": ""
+},
+
+{
+    "id": "20270606-reds",
+    "title": "浦和レッズ vs ガンバ大阪",
+    "competition": "J1リーグ 第38節",
+    "start": "2027-06-06T14:00:00+09:00",
+    "location": "埼玉スタジアム2002",
+    "youtube": {},
+    "result": ""
 }
 
 ]
