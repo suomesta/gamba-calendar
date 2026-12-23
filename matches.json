@@ -6,7 +6,7 @@
     "competition": "J1リーグ 第1節",
     "start": "2026-08-07T19:30:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=g8XD26eGChE",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=g8XD26eGChE",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=uypUvAS6fvs",
                 "DAZN": "https://www.youtube.com/watch?v=iChQ_yH_uYQ"},
     "result": "W 4-3"
@@ -28,7 +28,7 @@
     "competition": "J1リーグ 第2節",
     "start": "2026-08-15T18:00:00+09:00",
     "location": "水戸信用金庫スタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=-8iqxzQxSsQ",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=-8iqxzQxSsQ",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=azAJnhII09c",
                 "DAZN": "https://www.youtube.com/watch?v=IFKcYOL0P2E"},
     "result": "D 1-1"
@@ -40,7 +40,7 @@
     "competition": "J1リーグ 第3節",
     "start": "2026-08-22T19:00:00+09:00",
     "location": "豊田スタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=ssjEfgWv8Lw",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ssjEfgWv8Lw",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=EsXd3qFTtoo",
                 "DAZN": "https://www.youtube.com/watch?v=v3DaI270mP4"},
     "result": "L 1-3"
@@ -52,7 +52,7 @@
     "competition": "天皇杯 2回戦",
     "start": "2026-08-26T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=RSOPTUHCgic",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=RSOPTUHCgic",
                 "スカパー公式": "https://www.youtube.com/watch?v=1E4h7ReIybs"},
     "result": "W 2-0"
 },
@@ -63,7 +63,7 @@
     "competition": "J1リーグ 第4節",
     "start": "2026-08-29T18:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=AKH9s0IOAtU",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=AKH9s0IOAtU",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=b_10uDVSItY",
                 "DAZN": "https://www.youtube.com/watch?v=KbL1WW5biM8"},
     "result": "D 0-0"
@@ -75,7 +75,7 @@
     "competition": "J1リーグ 第5節",
     "start": "2026-09-02T19:00:00+09:00",
     "location": "PEACE STADIUM Connected by SoftBank",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=o9jP_R_ZFJ4",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=o9jP_R_ZFJ4",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=2UXhz3n0jR8",
                 "DAZN": "https://www.youtube.com/watch?v=78q00NTcasw"},
     "result": "D 2-2"
@@ -87,7 +87,7 @@
     "competition": "J1リーグ 第6節",
     "start": "2026-09-06T18:00:00+09:00",
     "location": "フクダ電子アリーナ",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=kCpGnaV38JM",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=kCpGnaV38JM",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=tK_HmICBgJs",
                 "DAZN": "https://www.youtube.com/watch?v=m-f_4qk_888"},
     "result": "L 0-2"
@@ -99,7 +99,7 @@
     "competition": "J1リーグ 第7節",
     "start": "2026-09-12T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=IbE9-Jy4eMU",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=IbE9-Jy4eMU",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=TK_2GMT8Wdk",
                 "DAZN": "https://www.youtube.com/watch?v=qM8GO37O2rI"},
     "result": "L 0-2"
@@ -111,7 +111,7 @@
     "competition": "ACLE 第1節",
     "start": "2026-09-15T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=Qvhvy5WjpYs",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=Qvhvy5WjpYs",
                 "AFC公式": "https://www.youtube.com/watch?v=ZBOkohwqSuw",
                 "DAZN": "https://www.youtube.com/watch?v=24WdH0_dp5U"},
     "result": "W 4-1"
@@ -123,7 +123,7 @@
     "competition": "J1リーグ 第8節",
     "start": "2026-09-20T17:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=I5RN2ydFeXA",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=I5RN2ydFeXA",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=QAoWlx3whFY",
                 "DAZN": "https://www.youtube.com/watch?v=vnrMjoh289g"},
     "result": "L 0-1"
@@ -135,7 +135,7 @@
     "competition": "天皇杯 3回戦",
     "start": "2026-09-23T17:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=XFWdpbsBh60",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=XFWdpbsBh60",
                 "スカパー公式": "https://www.youtube.com/watch?v=TB-qLRHPWPI"},
     "result": "W 5-0"
 },
@@ -146,7 +146,7 @@
     "competition": "Jリーグ杯 1stラウンド 4回戦",
     "start": "2026-10-03T19:00:00+09:00",
     "location": "三協フロンテア柏スタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=YQ0yyAddENg",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=YQ0yyAddENg",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=_a8JZxx3vfs",
                 "スカパー公式": "https://www.youtube.com/watch?v=Qpw-t_3TeGs"},
     "result": "L 4-5"
@@ -158,7 +158,7 @@
     "competition": "J1リーグ 第9節",
     "start": "2026-10-09T19:00:00+09:00",
     "location": "メルカリスタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=gfRcuSIepbY",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=gfRcuSIepbY",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=VvrwdiDF81E",
                 "DAZN": "https://www.youtube.com/watch?v=eb27shXohkY"},
     "result": "L 0-2"
@@ -170,7 +170,7 @@
     "competition": "ACLE 第2節",
     "start": "2026-10-13T16:45:00+09:00",
     "location": "オーストラリア・ニューカッスル国際スポーツセンター",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=0unf8Awpj8w",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=0unf8Awpj8w",
                 "AFC公式": "https://www.youtube.com/watch?v=pb_8CjINXGg",
                 "DAZN": "https://www.youtube.com/watch?v=TFnIpHrX-Ag"},
     "result": "W 3-1"
@@ -182,7 +182,7 @@
     "competition": "J1リーグ 第10節",
     "start": "2026-10-17T13:00:00+09:00",
     "location": "IAIスタジアム日本平",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=ThSt5n8qJVc",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ThSt5n8qJVc",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=6i_9mUGVUFE",
                 "DAZN": "https://www.youtube.com/watch?v=D53XHigWsDY"},
     "result": "D 2-2"
@@ -194,7 +194,7 @@
     "competition": "J1リーグ 第11節",
     "start": "2026-10-21T19:00:00+09:00",
     "location": "ベスト電器スタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=KNGfCYD-rBs",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=KNGfCYD-rBs",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=DuYmBEq0RQY",
                 "DAZN": "https://www.youtube.com/watch?v=rQotqh783f8"},
     "result": "W 2-1"
@@ -206,7 +206,7 @@
     "competition": "J1リーグ 第12節",
     "start": "2026-10-24T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=N3OfHA2mPZI",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=N3OfHA2mPZI",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=wGPDTQGculc",
                 "DAZN": "https://www.youtube.com/watch?v=u00wQBNcYjs"},
     "result": "D 2-2"
@@ -218,7 +218,7 @@
     "competition": "ACLE 第3節",
     "start": "2026-10-28T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=xtjGWRqJSnU",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=xtjGWRqJSnU",
                 "AFC公式": "https://www.youtube.com/watch?v=MF8oR-FYNz0",
                 "DAZN": "https://www.youtube.com/watch?v=I2qq8iqKpkY"},
     "result": "D 1-1"
@@ -230,7 +230,7 @@
     "competition": "J1リーグ 第13節",
     "start": "2026-11-01T16:00:00+09:00",
     "location": "町田GIONスタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=QoRbDy_lfXM",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=QoRbDy_lfXM",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=Pzqb_CH-FJ0",
                 "DAZN": "https://www.youtube.com/watch?v=y8cam2BOer8"},
     "result": "D 0-0"
@@ -242,7 +242,7 @@
     "competition": "ACLE 第4節",
     "start": "2026-11-04T19:00:00+09:00",
     "location": "韓国・浦項スティールヤード",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=fDz3k1-wR6Q",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=fDz3k1-wR6Q",
                 "AFC公式": "https://www.youtube.com/watch?v=OrZC_tTVduk",
                 "DAZN": "https://www.youtube.com/watch?v=w6eQda7EnPA"},
     "result": "D 3-3"
@@ -254,7 +254,7 @@
     "competition": "J1リーグ 第14節",
     "start": "2026-11-08T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=OTKe8t0tIH4",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=OTKe8t0tIH4",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=0FnGyVOktEg",
                 "DAZN": "https://www.youtube.com/watch?v=WaPret_RSMg"},
     "result": "L 2-3"
@@ -266,7 +266,7 @@
     "competition": "J1リーグ 第15節",
     "start": "2026-11-21T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=rjo4qbzDuJ0",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=rjo4qbzDuJ0",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=sdrrPLetHSs",
                 "DAZN": "https://www.youtube.com/watch?v=wu5x1-68deY"},
     "result": "L 0-1"
@@ -278,7 +278,7 @@
     "competition": "ACLE 第5節",
     "start": "2026-11-25T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=vAsNMUpOoX4",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=vAsNMUpOoX4",
                 "AFC公式": "https://www.youtube.com/watch?v=nC533KA85ZE",
                 "DAZN": "https://www.youtube.com/watch?v=rx7tGyD8iLI"},
     "result": "W 2-0"
@@ -290,7 +290,7 @@
     "competition": "J1リーグ 第17節",
     "start": "2026-11-29T15:00:00+09:00",
     "location": "Uvanceとどろきスタジアム by Fujitsu",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=0jwTQZE5Xg4",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=0jwTQZE5Xg4",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=sfSSiSJGP-Y",
                 "DAZN": "https://www.youtube.com/watch?v=W1W3n5gimWo"},
     "result": "W 2-1"
@@ -302,7 +302,7 @@
     "competition": "ACLE 第6節",
     "start": "2026-12-02T19:00:00+09:00",
     "location": "韓国・全州ワールドカップ競技場",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=RYb8qp0qkEs",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=RYb8qp0qkEs",
                 "AFC公式": "https://www.youtube.com/watch?v=gyL9cZirzvI",
                 "DAZN": "https://www.youtube.com/watch?v=qS-1HwZ9MDs"},
     "result": "L 0-1"
@@ -314,7 +314,7 @@
     "competition": "J1リーグ 第18節",
     "start": "2026-12-06T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=tM-OFmEx8jo",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=tM-OFmEx8jo",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=IQ8FgTy7ApY",
                 "DAZN": "https://www.youtube.com/watch?v=v3VVypRnZsc"},
     "result": "D 0-0"
@@ -326,7 +326,7 @@
     "competition": "天皇杯 ラウンド16",
     "start": "2026-12-09T18:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=ngw8JTKrz7k",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ngw8JTKrz7k",
                 "スカパー公式": "https://www.youtube.com/watch?v=UkGF4QWo7ug"},
     "result": "W 2-1"
 },
@@ -337,7 +337,7 @@
     "competition": "J1リーグ 第19節",
     "start": "2026-12-12T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=nLjTPxO68Ng",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=nLjTPxO68Ng",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=S5_tA06MAOo",
                 "DAZN": "https://www.youtube.com/watch?v=HXLjUIprRyk"},
     "result": "W 1-0"
@@ -349,7 +349,7 @@
     "competition": "J1リーグ 第16節",
     "start": "2026-12-16T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=IpqIeMe2rGs",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=IpqIeMe2rGs",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=_3n2kGsqBp4",
                 "DAZN": "https://www.youtube.com/watch?v=tClIGFPpOeU"},
     "result": "W 1-0"
@@ -361,7 +361,7 @@
     "competition": "J1リーグ 第20節",
     "start": "2026-12-19T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ガンバ公式": "https://www.youtube.com/watch?v=lYbZiT_x6Sc",
+    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=lYbZiT_x6Sc",
                 "Jリーグ公式": "https://www.youtube.com/watch?v=WmAWw2CyoIw",
                 "DAZN": "https://www.youtube.com/watch?v=vXwvamg8gCs"},
     "result": "W 1-0"
@@ -373,6 +373,16 @@
     "competition": "天皇杯 準々決勝",
     "start": "2026-12-23T18:30:00+09:00",
     "location": "エディオンピースウイング広島",
+    "youtube": {"スカパー公式": "https://www.youtube.com/live/xw9YYePZpeU"},
+    "result": "W 1-0"
+},
+
+{
+    "id": "20261227-zelvia",
+    "title": "FC町田ゼルビア vs ガンバ大阪",
+    "competition": "天皇杯 準決勝",
+    "start": "2026-12-27T13:10:00+09:00",
+    "location": "埼玉スタジアム2002",
     "youtube": {},
     "result": ""
 },
