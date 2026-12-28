@@ -835,7 +835,9 @@ ${m.result ? `
 `;
 
  const youtubeContainer = document.getElementById("youtube-links");
- const youtubeLinks = Object.entries(m.youtube);
+ const youtubeLinks = Array.isArray(m.youtube)
+     ? m.youtube
+     : Object.entries(m.youtube || {});
 
  if (youtubeLinks.length) {
      const heading = document.createElement("b");

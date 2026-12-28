@@ -6,10 +6,10 @@
     "competition": "J1リーグ 第1節",
     "start": "2026-08-07T19:30:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=g8XD26eGChE",
-                "レポート": "https://www.youtube.com/watch?v=1hMx1bDqQEY",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=uypUvAS6fvs",
-                "DAZN": "https://www.youtube.com/watch?v=iChQ_yH_uYQ"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=g8XD26eGChE"],
+                ["レポート", "https://www.youtube.com/watch?v=1hMx1bDqQEY"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=uypUvAS6fvs"],
+                ["DAZN", "https://www.youtube.com/watch?v=iChQ_yH_uYQ"]],
     "result": "W 4-3"
 },
 
@@ -19,7 +19,7 @@
     "competition": "ACLEプレーオフ",
     "start": "2026-08-11T19:30:00+09:00",
     "location": "韓国・江陵総合競技場",
-    "youtube": {"AFC公式": "https://www.youtube.com/watch?v=Tlzc5xKitHQ"},
+    "youtube": [["AFC公式", "https://www.youtube.com/watch?v=Tlzc5xKitHQ"]],
     "result": "W 1-0"
 },
 
@@ -29,9 +29,9 @@
     "competition": "J1リーグ 第2節",
     "start": "2026-08-15T18:00:00+09:00",
     "location": "水戸信用金庫スタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=-8iqxzQxSsQ",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=azAJnhII09c",
-                "DAZN": "https://www.youtube.com/watch?v=IFKcYOL0P2E"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=-8iqxzQxSsQ"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=azAJnhII09c"],
+                ["DAZN", "https://www.youtube.com/watch?v=IFKcYOL0P2E"]],
     "result": "D 1-1"
 },
 
@@ -41,9 +41,9 @@
     "competition": "J1リーグ 第3節",
     "start": "2026-08-22T19:00:00+09:00",
     "location": "豊田スタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ssjEfgWv8Lw",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=EsXd3qFTtoo",
-                "DAZN": "https://www.youtube.com/watch?v=v3DaI270mP4"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=ssjEfgWv8Lw"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=EsXd3qFTtoo"],
+                ["DAZN", "https://www.youtube.com/watch?v=v3DaI270mP4"]],
     "result": "L 1-3"
 },
 
@@ -53,8 +53,8 @@
     "competition": "天皇杯 2回戦",
     "start": "2026-08-26T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=RSOPTUHCgic",
-                "スカパー公式": "https://www.youtube.com/watch?v=1E4h7ReIybs"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=RSOPTUHCgic"],
+                ["スカパー公式", "https://www.youtube.com/watch?v=1E4h7ReIybs"]],
     "result": "W 2-0"
 },
 
@@ -64,10 +64,10 @@
     "competition": "J1リーグ 第4節",
     "start": "2026-08-29T18:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=AKH9s0IOAtU",
-                "レポート": "https://www.youtube.com/watch?v=hlRT0m8SxkI",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=b_10uDVSItY",
-                "DAZN": "https://www.youtube.com/watch?v=KbL1WW5biM8"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=AKH9s0IOAtU"],
+                ["レポート", "https://www.youtube.com/watch?v=hlRT0m8SxkI"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=b_10uDVSItY"],
+                ["DAZN", "https://www.youtube.com/watch?v=KbL1WW5biM8"]],
     "result": "D 0-0"
 },
 
@@ -77,9 +77,9 @@
     "competition": "J1リーグ 第5節",
     "start": "2026-09-02T19:00:00+09:00",
     "location": "PEACE STADIUM Connected by SoftBank",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=o9jP_R_ZFJ4",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=2UXhz3n0jR8",
-                "DAZN": "https://www.youtube.com/watch?v=78q00NTcasw"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=o9jP_R_ZFJ4"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=2UXhz3n0jR8"],
+                ["DAZN", "https://www.youtube.com/watch?v=78q00NTcasw"]],
     "result": "D 2-2"
 },
 
@@ -89,9 +89,9 @@
     "competition": "J1リーグ 第6節",
     "start": "2026-09-06T18:00:00+09:00",
     "location": "フクダ電子アリーナ",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=kCpGnaV38JM",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=tK_HmICBgJs",
-                "DAZN": "https://www.youtube.com/watch?v=m-f_4qk_888"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=kCpGnaV38JM"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=tK_HmICBgJs"],
+                ["DAZN", "https://www.youtube.com/watch?v=m-f_4qk_888"]],
     "result": "L 0-2"
 },
 
@@ -101,10 +101,10 @@
     "competition": "J1リーグ 第7節",
     "start": "2026-09-12T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=IbE9-Jy4eMU",
-                "レポート": "https://www.youtube.com/watch?v=RYkHusXN19Q",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=TK_2GMT8Wdk",
-                "DAZN": "https://www.youtube.com/watch?v=qM8GO37O2rI"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=IbE9-Jy4eMU"],
+                ["レポート", "https://www.youtube.com/watch?v=RYkHusXN19Q"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=TK_2GMT8Wdk"],
+                ["DAZN", "https://www.youtube.com/watch?v=qM8GO37O2rI"]],
     "result": "L 0-2"
 },
 
@@ -114,10 +114,10 @@
     "competition": "ACLE 第1節",
     "start": "2026-09-15T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=Qvhvy5WjpYs",
-                "レポート": "https://www.youtube.com/watch?v=JIijw8hbhWU",
-                "AFC公式": "https://www.youtube.com/watch?v=ZBOkohwqSuw",
-                "DAZN": "https://www.youtube.com/watch?v=24WdH0_dp5U"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=Qvhvy5WjpYs"],
+                ["レポート", "https://www.youtube.com/watch?v=JIijw8hbhWU"],
+                ["AFC公式", "https://www.youtube.com/watch?v=ZBOkohwqSuw"],
+                ["DAZN", "https://www.youtube.com/watch?v=24WdH0_dp5U"]],
     "result": "W 4-1"
 },
 
@@ -127,10 +127,10 @@
     "competition": "J1リーグ 第8節",
     "start": "2026-09-20T17:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=I5RN2ydFeXA",
-                "レポート": "https://www.youtube.com/watch?v=K_NwWSMjP2g",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=QAoWlx3whFY",
-                "DAZN": "https://www.youtube.com/watch?v=vnrMjoh289g"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=I5RN2ydFeXA"],
+                ["レポート", "https://www.youtube.com/watch?v=K_NwWSMjP2g"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=QAoWlx3whFY"],
+                ["DAZN", "https://www.youtube.com/watch?v=vnrMjoh289g"]],
     "result": "L 0-1"
 },
 
@@ -140,8 +140,8 @@
     "competition": "天皇杯 3回戦",
     "start": "2026-09-23T17:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=XFWdpbsBh60",
-                "スカパー公式": "https://www.youtube.com/watch?v=TB-qLRHPWPI"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=XFWdpbsBh60"],
+                ["スカパー公式", "https://www.youtube.com/watch?v=TB-qLRHPWPI"]],
     "result": "W 5-0"
 },
 
@@ -151,9 +151,9 @@
     "competition": "Jリーグ杯 1stラウンド 4回戦",
     "start": "2026-10-03T19:00:00+09:00",
     "location": "三協フロンテア柏スタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=YQ0yyAddENg",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=_a8JZxx3vfs",
-                "スカパー公式": "https://www.youtube.com/watch?v=Qpw-t_3TeGs"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=YQ0yyAddENg"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=_a8JZxx3vfs"],
+                ["スカパー公式", "https://www.youtube.com/watch?v=Qpw-t_3TeGs"]],
     "result": "L 4-5"
 },
 
@@ -163,9 +163,9 @@
     "competition": "J1リーグ 第9節",
     "start": "2026-10-09T19:00:00+09:00",
     "location": "メルカリスタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=gfRcuSIepbY",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=VvrwdiDF81E",
-                "DAZN": "https://www.youtube.com/watch?v=eb27shXohkY"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=gfRcuSIepbY"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=VvrwdiDF81E"],
+                ["DAZN", "https://www.youtube.com/watch?v=eb27shXohkY"]],
     "result": "L 0-2"
 },
 
@@ -175,10 +175,10 @@
     "competition": "ACLE 第2節",
     "start": "2026-10-13T16:45:00+09:00",
     "location": "オーストラリア・ニューカッスル国際スポーツセンター",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=0unf8Awpj8w",
-                "レポート": "https://www.youtube.com/watch?v=HhQWL5jJhRw",
-                "AFC公式": "https://www.youtube.com/watch?v=pb_8CjINXGg",
-                "DAZN": "https://www.youtube.com/watch?v=TFnIpHrX-Ag"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=0unf8Awpj8w"],
+                ["レポート", "https://www.youtube.com/watch?v=HhQWL5jJhRw"],
+                ["AFC公式", "https://www.youtube.com/watch?v=pb_8CjINXGg"],
+                ["DAZN", "https://www.youtube.com/watch?v=TFnIpHrX-Ag"]],
     "result": "W 3-1"
 },
 
@@ -188,9 +188,9 @@
     "competition": "J1リーグ 第10節",
     "start": "2026-10-17T13:00:00+09:00",
     "location": "IAIスタジアム日本平",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ThSt5n8qJVc",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=6i_9mUGVUFE",
-                "DAZN": "https://www.youtube.com/watch?v=D53XHigWsDY"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=ThSt5n8qJVc"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=6i_9mUGVUFE"],
+                ["DAZN", "https://www.youtube.com/watch?v=D53XHigWsDY"]],
     "result": "D 2-2"
 },
 
@@ -200,9 +200,9 @@
     "competition": "J1リーグ 第11節",
     "start": "2026-10-21T19:00:00+09:00",
     "location": "ベスト電器スタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=KNGfCYD-rBs",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=DuYmBEq0RQY",
-                "DAZN": "https://www.youtube.com/watch?v=rQotqh783f8"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=KNGfCYD-rBs"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=DuYmBEq0RQY"],
+                ["DAZN", "https://www.youtube.com/watch?v=rQotqh783f8"]],
     "result": "W 2-1"
 },
 
@@ -212,10 +212,10 @@
     "competition": "J1リーグ 第12節",
     "start": "2026-10-24T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=N3OfHA2mPZI",
-                "レポート": "https://www.youtube.com/watch?v=iMQ92FtLzXs",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=wGPDTQGculc",
-                "DAZN": "https://www.youtube.com/watch?v=u00wQBNcYjs"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=N3OfHA2mPZI"],
+                ["レポート", "https://www.youtube.com/watch?v=iMQ92FtLzXs"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=wGPDTQGculc"],
+                ["DAZN", "https://www.youtube.com/watch?v=u00wQBNcYjs"]],
     "result": "D 2-2"
 },
 
@@ -225,10 +225,10 @@
     "competition": "ACLE 第3節",
     "start": "2026-10-28T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=xtjGWRqJSnU",
-                "レポート": "https://www.youtube.com/watch?v=7trNfKbPyP8",
-                "AFC公式": "https://www.youtube.com/watch?v=MF8oR-FYNz0",
-                "DAZN": "https://www.youtube.com/watch?v=I2qq8iqKpkY"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=xtjGWRqJSnU"],
+                ["レポート", "https://www.youtube.com/watch?v=7trNfKbPyP8"],
+                ["AFC公式", "https://www.youtube.com/watch?v=MF8oR-FYNz0"],
+                ["DAZN", "https://www.youtube.com/watch?v=I2qq8iqKpkY"]],
     "result": "D 1-1"
 },
 
@@ -238,9 +238,9 @@
     "competition": "J1リーグ 第13節",
     "start": "2026-11-01T16:00:00+09:00",
     "location": "町田GIONスタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=QoRbDy_lfXM",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=Pzqb_CH-FJ0",
-                "DAZN": "https://www.youtube.com/watch?v=y8cam2BOer8"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=QoRbDy_lfXM"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=Pzqb_CH-FJ0"],
+                ["DAZN", "https://www.youtube.com/watch?v=y8cam2BOer8"]],
     "result": "D 0-0"
 },
 
@@ -250,10 +250,10 @@
     "competition": "ACLE 第4節",
     "start": "2026-11-04T19:00:00+09:00",
     "location": "韓国・浦項スティールヤード",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=fDz3k1-wR6Q",
-                "レポート": "https://www.youtube.com/watch?v=OL2zVdtAkGU",
-                "AFC公式": "https://www.youtube.com/watch?v=OrZC_tTVduk",
-                "DAZN": "https://www.youtube.com/watch?v=w6eQda7EnPA"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=fDz3k1-wR6Q"],
+                ["レポート", "https://www.youtube.com/watch?v=OL2zVdtAkGU"],
+                ["AFC公式", "https://www.youtube.com/watch?v=OrZC_tTVduk"],
+                ["DAZN", "https://www.youtube.com/watch?v=w6eQda7EnPA"]],
     "result": "D 3-3"
 },
 
@@ -263,10 +263,10 @@
     "competition": "J1リーグ 第14節",
     "start": "2026-11-08T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=OTKe8t0tIH4",
-                "レポート": "https://www.youtube.com/watch?v=ZqBj9_WoKn0",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=0FnGyVOktEg",
-                "DAZN": "https://www.youtube.com/watch?v=WaPret_RSMg"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=OTKe8t0tIH4"],
+                ["レポート", "https://www.youtube.com/watch?v=ZqBj9_WoKn0"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=0FnGyVOktEg"],
+                ["DAZN", "https://www.youtube.com/watch?v=WaPret_RSMg"]],
     "result": "L 2-3"
 },
 
@@ -276,10 +276,10 @@
     "competition": "J1リーグ 第15節",
     "start": "2026-11-21T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=rjo4qbzDuJ0",
-                "レポート": "https://www.youtube.com/watch?v=Tpu9jbWfruc",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=sdrrPLetHSs",
-                "DAZN": "https://www.youtube.com/watch?v=wu5x1-68deY"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=rjo4qbzDuJ0"],
+                ["レポート", "https://www.youtube.com/watch?v=Tpu9jbWfruc"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=sdrrPLetHSs"],
+                ["DAZN", "https://www.youtube.com/watch?v=wu5x1-68deY"]],
     "result": "L 0-1"
 },
 
@@ -289,10 +289,10 @@
     "competition": "ACLE 第5節",
     "start": "2026-11-25T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=vAsNMUpOoX4",
-                "レポート": "https://www.youtube.com/watch?v=ZDazeIOOrnQ",
-                "AFC公式": "https://www.youtube.com/watch?v=nC533KA85ZE",
-                "DAZN": "https://www.youtube.com/watch?v=rx7tGyD8iLI"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=vAsNMUpOoX4"],
+                ["レポート", "https://www.youtube.com/watch?v=ZDazeIOOrnQ"],
+                ["AFC公式", "https://www.youtube.com/watch?v=nC533KA85ZE"],
+                ["DAZN", "https://www.youtube.com/watch?v=rx7tGyD8iLI"]],
     "result": "W 2-0"
 },
 
@@ -302,9 +302,9 @@
     "competition": "J1リーグ 第17節",
     "start": "2026-11-29T15:00:00+09:00",
     "location": "Uvanceとどろきスタジアム by Fujitsu",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=0jwTQZE5Xg4",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=sfSSiSJGP-Y",
-                "DAZN": "https://www.youtube.com/watch?v=W1W3n5gimWo"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=0jwTQZE5Xg4"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=sfSSiSJGP-Y"],
+                ["DAZN", "https://www.youtube.com/watch?v=W1W3n5gimWo"]],
     "result": "W 2-1"
 },
 
@@ -314,10 +314,10 @@
     "competition": "ACLE 第6節",
     "start": "2026-12-02T19:00:00+09:00",
     "location": "韓国・全州ワールドカップ競技場",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=RYb8qp0qkEs",
-                "レポート": "https://www.youtube.com/watch?v=04leWNV7zfI",
-                "AFC公式": "https://www.youtube.com/watch?v=gyL9cZirzvI",
-                "DAZN": "https://www.youtube.com/watch?v=qS-1HwZ9MDs"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=RYb8qp0qkEs"],
+                ["レポート", "https://www.youtube.com/watch?v=04leWNV7zfI"],
+                ["AFC公式", "https://www.youtube.com/watch?v=gyL9cZirzvI"],
+                ["DAZN", "https://www.youtube.com/watch?v=qS-1HwZ9MDs"]],
     "result": "L 0-1"
 },
 
@@ -327,10 +327,10 @@
     "competition": "J1リーグ 第18節",
     "start": "2026-12-06T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=tM-OFmEx8jo",
-                "レポート": "https://www.youtube.com/watch?v=pspLUWIwjnY",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=IQ8FgTy7ApY",
-                "DAZN": "https://www.youtube.com/watch?v=v3VVypRnZsc"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=tM-OFmEx8jo"],
+                ["レポート", "https://www.youtube.com/watch?v=pspLUWIwjnY"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=IQ8FgTy7ApY"],
+                ["DAZN", "https://www.youtube.com/watch?v=v3VVypRnZsc"]],
     "result": "D 0-0"
 },
 
@@ -340,8 +340,8 @@
     "competition": "天皇杯 ラウンド16",
     "start": "2026-12-09T18:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=ngw8JTKrz7k",
-                "スカパー公式": "https://www.youtube.com/watch?v=UkGF4QWo7ug"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=ngw8JTKrz7k"],
+                ["スカパー公式", "https://www.youtube.com/watch?v=UkGF4QWo7ug"]],
     "result": "W 2-1"
 },
 
@@ -351,10 +351,10 @@
     "competition": "J1リーグ 第19節",
     "start": "2026-12-12T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=nLjTPxO68Ng",
-                "レポート": "https://www.youtube.com/watch?v=Y4n60-pfHMY",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=S5_tA06MAOo",
-                "DAZN": "https://www.youtube.com/watch?v=HXLjUIprRyk"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=nLjTPxO68Ng"],
+                ["レポート", "https://www.youtube.com/watch?v=Y4n60-pfHMY"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=S5_tA06MAOo"],
+                ["DAZN", "https://www.youtube.com/watch?v=HXLjUIprRyk"]],
     "result": "W 1-0"
 },
 
@@ -364,10 +364,10 @@
     "competition": "J1リーグ 第16節",
     "start": "2026-12-16T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=IpqIeMe2rGs",
-                "レポート": "https://www.youtube.com/watch?v=--GhLMfqJa4",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=_3n2kGsqBp4",
-                "DAZN": "https://www.youtube.com/watch?v=tClIGFPpOeU"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=IpqIeMe2rGs"],
+                ["レポート", "https://www.youtube.com/watch?v=--GhLMfqJa4"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=_3n2kGsqBp4"],
+                ["DAZN", "https://www.youtube.com/watch?v=tClIGFPpOeU"]],
     "result": "W 1-0"
 },
 
@@ -377,10 +377,10 @@
     "competition": "J1リーグ 第20節",
     "start": "2026-12-19T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {"ハイライト": "https://www.youtube.com/watch?v=lYbZiT_x6Sc",
-                "レポート": "https://www.youtube.com/watch?v=uIujXgynPTw",
-                "Jリーグ公式": "https://www.youtube.com/watch?v=WmAWw2CyoIw",
-                "DAZN": "https://www.youtube.com/watch?v=vXwvamg8gCs"},
+    "youtube": [["ハイライト", "https://www.youtube.com/watch?v=lYbZiT_x6Sc"],
+                ["レポート", "https://www.youtube.com/watch?v=uIujXgynPTw"],
+                ["Jリーグ公式", "https://www.youtube.com/watch?v=WmAWw2CyoIw"],
+                ["DAZN", "https://www.youtube.com/watch?v=vXwvamg8gCs"]],
     "result": "W 1-0"
 },
 
@@ -390,7 +390,7 @@
     "competition": "天皇杯 準々決勝",
     "start": "2026-12-23T18:30:00+09:00",
     "location": "エディオンピースウイング広島",
-    "youtube": {"スカパー公式": "https://www.youtube.com/live/xw9YYePZpeU"},
+    "youtube": [["スカパー公式", "https://www.youtube.com/live/xw9YYePZpeU"]],
     "result": "W 1-0"
 },
 
@@ -400,10 +400,10 @@
     "competition": "天皇杯 準決勝",
     "start": "2026-12-27T13:10:00+09:00",
     "location": "埼玉スタジアム2002",
-    "youtube": {"NHK1": "https://x.com/NHK_soccer/status/2137047473130532953/video/1",
-                "2": "https://x.com/NHK_soccer/status/2137050162178527267/video/1",
-                "3": "https://x.com/NHK_soccer/status/2137059915596263845/video/1",
-                "4": "https://x.com/NHK_soccer/status/2137066794816872600/video/1"},
+    "youtube": [["NHK1", "https://x.com/NHK_soccer/status/2137047473130532953/video/1"],
+                ["2", "https://x.com/NHK_soccer/status/2137050162178527267/video/1"],
+                ["3", "https://x.com/NHK_soccer/status/2137059915596263845/video/1"],
+                ["4", "https://x.com/NHK_soccer/status/2137066794816872600/video/1"]],
     "result": "W 3-1"
 },
 
@@ -413,7 +413,7 @@
     "competition": "天皇杯 決勝",
     "start": "2027-01-01T13:45:00+09:00",
     "location": "MUFGスタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -423,7 +423,7 @@
     "competition": "ACLE 第7節",
     "start": "2027-02-09T21:15:00+09:00",
     "location": "タイ・ラーチャブリースタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -433,7 +433,7 @@
     "competition": "J1リーグ 第21節",
     "start": "2027-02-13T13:45:00+09:00",
     "location": "ヤンマースタジアム長居",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -443,7 +443,7 @@
     "competition": "ACLE 第8節",
     "start": "2027-02-16T19:00:00+09:00",
     "location": "吹田サッカースタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -453,7 +453,7 @@
     "competition": "J1リーグ 第22節",
     "start": "2027-02-20T12:55:00+09:00",
     "location": "JFEスチール明石球技場",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -463,7 +463,7 @@
     "competition": "J1リーグ 第25節",
     "start": "2027-02-24T19:00:00+09:00",
     "location": "ノエビアスタジアム神戸",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -473,7 +473,7 @@
     "competition": "J1リーグ 第23節",
     "start": "2027-02-28T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -483,7 +483,7 @@
     "competition": "J1リーグ 第24節",
     "start": "2027-03-05T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -493,7 +493,7 @@
     "competition": "J1リーグ 第27節",
     "start": "2027-03-20T14:00:00+09:00",
     "location": "エディオンピースウイング広島",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -503,7 +503,7 @@
     "competition": "J1リーグ 第28節",
     "start": "2027-04-02T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -513,7 +513,7 @@
     "competition": "J1リーグ 第26節",
     "start": "2027-04-07T19:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -523,7 +523,7 @@
     "competition": "J1リーグ 第29節",
     "start": "2027-04-10T15:00:00+09:00",
     "location": "味の素スタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -533,7 +533,7 @@
     "competition": "J1リーグ 第30節",
     "start": "2027-04-18T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -543,7 +543,7 @@
     "competition": "J1リーグ 第31節",
     "start": "2027-04-25T17:00:00+09:00",
     "location": "三協フロンテア柏スタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -553,7 +553,7 @@
     "competition": "J1リーグ 第33節",
     "start": "2027-05-05T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -563,7 +563,7 @@
     "competition": "J1リーグ 第34節",
     "start": "2027-05-09T14:00:00+09:00",
     "location": "日産スタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -573,7 +573,7 @@
     "competition": "J1リーグ 第35節",
     "start": "2027-05-15T16:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -583,7 +583,7 @@
     "competition": "J1リーグ 第36節",
     "start": "2027-05-23T16:00:00+09:00",
     "location": "味の素スタジアム",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -593,7 +593,7 @@
     "competition": "J1リーグ 第37節",
     "start": "2027-05-30T15:00:00+09:00",
     "location": "パナソニックスタジアム吹田",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 },
 
@@ -603,7 +603,7 @@
     "competition": "J1リーグ 第38節",
     "start": "2027-06-06T14:00:00+09:00",
     "location": "埼玉スタジアム2002",
-    "youtube": {},
+    "youtube": [],
     "result": ""
 }
 
