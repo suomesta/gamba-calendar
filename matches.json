@@ -400,7 +400,10 @@
     "competition": "天皇杯 準決勝",
     "start": "2026-12-27T13:10:00+09:00",
     "location": "埼玉スタジアム2002",
-    "youtube": {},
+    "youtube": {"NHK1": "https://x.com/NHK_soccer/status/2137047473130532953/video/1",
+                "2": "https://x.com/NHK_soccer/status/2137050162178527267/video/1",
+                "3": "https://x.com/NHK_soccer/status/2137059915596263845/video/1",
+                "4": "https://x.com/NHK_soccer/status/2137066794816872600/video/1"},
     "result": "W 3-1"
 },
 
